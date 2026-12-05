@@ -11,4 +11,9 @@ public class ContaBancaria {
            saldo += valor ;
         }
     }
+
+    public double consultarSaldo(){
+
+       return saldo;
+    }
 }
