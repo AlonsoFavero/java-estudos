@@ -7,6 +7,7 @@ public class TesteContaBancaria {
         ContaBancaria conta = new ContaBancaria();
 
         conta.depositar(100);
+        conta.depositar(-50);
 
         System.out.println(conta.consultarSaldo());
     }
