@@ -1,4 +1,6 @@
 package poo.solid;
 
-public class Fax {
+public interface Fax {
+
+    public void enviarFax();
 }
