@@ -5,8 +5,10 @@ public class TesteDesconto {
 
         Desconto descontoVip = new DescontoVip();
         Desconto descontoComum = new DescontoClienteComum();
+        CalculadoraDesconto calculadora = new CalculadoraDesconto();
 
-        System.out.println("Cliente comum: " + descontoComum.aplicar(100));
+       System.out.println("Calculadora: " + calculadora.calcular( 100, descontoVip));
+       System.out.println("Cliente comum: " + calculadora.calcular(100, descontoComum));
         System.out.println("VIP: " + descontoVip.aplicar(100));
     }
 }
