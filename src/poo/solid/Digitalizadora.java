@@ -1,4 +1,6 @@
 package poo.solid;
 
-public class Digitalizadora {
+public interface Digitalizadora {
+
+    public void digitalizar();
 }
