@@ -1,9 +1,9 @@
 package poo.solid;
 
-public class CalcularDesconto {
+public class CalculadoraDesconto {
 
-    public double calcular(double valor){
+    public double calcular(double valor, Desconto desconto){
 
-        return valor;
+        return desconto.aplicar(valor);
     }
 }
