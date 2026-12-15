@@ -1,17 +1,21 @@
 package poo.abstracao;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class TestePagamento {
     public static void main(String[] args){
 
-     Pagamento paga = new PagamentoPix();
-     Pagamento pagaNoCartao = new PagamentoCartao();
-     Pagamento pagaNoBoleto = new PagamentoBoleto();
+        List<Pagamento> pagamentos = new ArrayList<>();
 
-     processarPagamento(paga, 100);
+        pagamentos.add(new PagamentoPix());
+        pagamentos.add(new PagamentoCartao());
+        pagamentos.add(new PagamentoBoleto());
 
-     processarPagamento(pagaNoCartao, 200);
+        for (Pagamento pagamento : pagamentos) {
 
-     processarPagamento(pagaNoBoleto, 300);
+            processarPagamento(pagamento, 100);
+        }
 
     }
     public static void processarPagamento(Pagamento pagamento, double valor) {
