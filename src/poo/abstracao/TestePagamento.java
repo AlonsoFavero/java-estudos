@@ -12,15 +12,20 @@ public class TestePagamento {
         pagamentos.add(new PagamentoCartao());
         pagamentos.add(new PagamentoBoleto());
 
-        for (Pagamento pagamento : pagamentos) {
-
-            processarPagamento(pagamento, 100);
-        }
+        processarPagamentos(pagamentos, 100);
 
     }
     public static void processarPagamento(Pagamento pagamento, double valor) {
 
         pagamento.pagar(valor);
+    }
+
+    public static void processarPagamentos(List<Pagamento> pagamentos, double valor) {
+
+        for (Pagamento pagamento : pagamentos) {
+
+            processarPagamento(pagamento, valor);
+        }
     }
 
 }
