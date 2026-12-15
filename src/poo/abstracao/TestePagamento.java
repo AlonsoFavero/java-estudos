@@ -6,8 +6,14 @@ public class TestePagamento {
      Pagamento paga = new PagamentoPix();
      Pagamento pagaNoCartao = new PagamentoCartao();
 
-     paga.pagar(100);
-     pagaNoCartao.pagar(200);
+     processarPagamento(paga, 100);
+
+     processarPagamento(pagaNoCartao, 200);
 
     }
+    public static void processarPagamento(Pagamento pagamento, double valor) {
+
+        pagamento.pagar(valor);
+    }
+
 }
