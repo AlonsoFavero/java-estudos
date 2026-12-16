@@ -26,10 +26,21 @@ public class TestePagamento {
             processarPagamento(pagamentos.get(i), valores.get(i));
         }
 
+        processarPagamento(new PagamentoPix(), 50);
+        processarPagamento(new PagamentoPix(), 0);
+
     }
     public static void processarPagamento(Pagamento pagamento, double valor) {
 
-        pagamento.pagar(valor);
+        if(validarPagamento(valor)){
+
+            pagamento.pagar(valor);
+
+        }else{
+
+            System.out.println("Valor de pagamento invalido");
+        }
+
     }
 
     public static void processarPagamentos(List<Pagamento> pagamentos, double valor) {
@@ -50,6 +61,15 @@ public class TestePagamento {
         }
 
         return total;
+    }
+
+    public static boolean validarPagamento(double valor){
+
+        if(valor > 0){
+
+            return true;
+        }
+        return false;
     }
 
 }
