@@ -7,12 +7,20 @@ public class TestePagamento {
     public static void main(String[] args){
 
         List<Pagamento> pagamentos = new ArrayList<>();
+        List<Double> valores = new ArrayList<>();
+
+        valores.add(100.0);
+        valores.add(200.0);
+        valores.add(300.0);
 
         pagamentos.add(new PagamentoPix());
         pagamentos.add(new PagamentoCartao());
         pagamentos.add(new PagamentoBoleto());
 
-        processarPagamentos(pagamentos, 100);
+        for (int i = 0; i < pagamentos.size(); i++) {
+
+            processarPagamento(pagamentos.get(i), valores.get(i));
+        }
 
     }
     public static void processarPagamento(Pagamento pagamento, double valor) {
