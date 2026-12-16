@@ -17,6 +17,10 @@ public class TestePagamento {
         pagamentos.add(new PagamentoCartao());
         pagamentos.add(new PagamentoBoleto());
 
+        double total = calcularTotal(valores);
+
+        System.out.println("Total dos pagamentos: R$ " + total);
+
         for (int i = 0; i < pagamentos.size(); i++) {
 
             processarPagamento(pagamentos.get(i), valores.get(i));
@@ -34,6 +38,18 @@ public class TestePagamento {
 
             processarPagamento(pagamento, valor);
         }
+    }
+
+    public static double calcularTotal(List<Double> valores ){
+
+        double total = 0;
+
+        for (Double valor : valores){
+
+            total = total + valor;
+        }
+
+        return total;
     }
 
 }
