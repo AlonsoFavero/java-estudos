@@ -32,13 +32,11 @@ public class TestePagamento {
     }
     public static void processarPagamento(Pagamento pagamento, double valor) {
 
-        if(validarPagamento(valor)){
-
+        try {
+            validarPagamento(valor);
             pagamento.pagar(valor);
-
-        }else{
-
-            System.out.println("Valor de pagamento invalido");
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
         }
 
     }
@@ -63,13 +61,12 @@ public class TestePagamento {
         return total;
     }
 
-    public static boolean validarPagamento(double valor){
+    public static void validarPagamento(double valor){
 
-        if(valor > 0){
+        if(valor <= 0){
 
-            return true;
+            throw new IllegalArgumentException("Valor de pagamento invalido");
         }
-        return false;
     }
 
 }
