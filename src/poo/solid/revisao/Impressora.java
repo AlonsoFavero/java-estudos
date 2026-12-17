@@ -1,4 +1,9 @@
 package poo.solid.revisao;
 
-public class Impressora {
+public interface Impressora {
+
+    public void imprimir();
+    public void digitalizar();
+    public void enviarFax();
+
 }
