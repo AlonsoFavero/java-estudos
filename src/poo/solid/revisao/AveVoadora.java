@@ -1,4 +1,6 @@
 package poo.solid.revisao;
 
-public class AveVoadora {
+public interface AveVoadora extends Ave{
+
+    public void voar();
 }
