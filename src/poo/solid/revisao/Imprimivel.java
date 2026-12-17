@@ -1,4 +1,5 @@
 package poo.solid.revisao;
 
-public class Imprimivel {
+public interface Imprimivel {
+    void imprimir();
 }
