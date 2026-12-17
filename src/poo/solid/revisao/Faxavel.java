@@ -1,4 +1,5 @@
 package poo.solid.revisao;
 
-public class Faxavel {
+public interface Faxavel {
+    void enviarFax();
 }
