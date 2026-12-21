@@ -1,4 +1,6 @@
 package poo.solid.revisao.projeto_final;
 
-public class Notificador {
+public interface Notificador {
+
+    void enviar(String mensagem);
 }
