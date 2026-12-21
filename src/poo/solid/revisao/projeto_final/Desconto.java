@@ -1,4 +1,6 @@
 package poo.solid.revisao.projeto_final;
 
-public class Desconto {
+public interface Desconto {
+
+    double calcular(double valor);
 }
