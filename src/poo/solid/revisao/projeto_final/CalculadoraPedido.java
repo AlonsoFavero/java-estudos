@@ -1,9 +1,9 @@
 package poo.solid.revisao.projeto_final;
 
-public class CalcularPedido {
+public class CalculadoraPedido {
 
-    public void calcularTotal(Pedido pedido){
+    public double calcularTotal(Pedido pedido){
 
-        pedido.getValor();
+       return pedido.getValor();
     }
 }
