@@ -2,7 +2,7 @@
 
 Repositório dedicado ao meu processo de aprendizagem em **Java**, com exercícios práticos, exemplos de código e aplicação dos principais conceitos da linguagem.
 
-O objetivo deste projeto é consolidar os fundamentos necessários para minha formação como **Desenvolvedor Backend Java**.
+O objetivo deste projeto é consolidar os fundamentos necessários para a minha formação como **Desenvolvedor Backend Java**.
 
 ---
 
@@ -10,8 +10,9 @@ O objetivo deste projeto é consolidar os fundamentos necessários para minha fo
 
 * Consolidar os fundamentos da linguagem Java
 * Praticar **Programação Orientada a Objetos (POO)**
-* Entender e aplicar Collections e Streams
+* Entender e aplicar Collections, Streams e Optional
 * Trabalhar com tratamento de exceções
+* Aplicar princípios **SOLID** e **Design Patterns**
 * Desenvolver código mais organizado e reutilizável
 * Criar uma base sólida para projetos Backend
 
@@ -19,21 +20,23 @@ O objetivo deste projeto é consolidar os fundamentos necessários para minha fo
 
 ## 📚 Conteúdos estudados
 
-### Collections
+### Programação Orientada a Objetos
 
-* `List`
-* `ArrayList`
-* `Set`
-* `HashSet`
-* `Map`
-* `HashMap`
+* Classes e objetos
+* Encapsulamento, composição, herança e abstração
+* Interfaces, classes abstratas e polimorfismo
+* `@Override`
+* `enum` e Generics
 
-### Manipulação de dados
+### Collections e manipulação de dados
 
-* `Streams`
+* `List` e `ArrayList`
+* `Set`, `HashSet`, `LinkedHashSet` e `TreeSet`
+* `Map`, `HashMap`, `LinkedHashMap` e operações como `computeIfAbsent`, `merge` e `replaceAll`
+* `Queue`, `Deque`, `PriorityQueue` e `Stack`
+* `Comparator` e `Comparable`
 * `Optional`
-* Lambda Expressions
-* `forEach`
+* Lambda Expressions e Streams API (operações de transformação, redução, busca, ordenação e contagem)
 
 ### Tratamento de exceções
 
@@ -43,22 +46,10 @@ O objetivo deste projeto é consolidar os fundamentos necessários para minha fo
 * `throw`
 * `throws`
 
-### Programação Orientada a Objetos
+### Boas práticas e padrões
 
-* Classes e objetos
-* Herança
-* Interfaces
-* Polimorfismo
-* Classes abstratas
-* `Override`
-
-### Outros conceitos
-
-* Generics
-* `enum`
-* `toString()`
-* `contains()`
-* `size()`
+* **SOLID**, com revisão e projeto final em `src/poo/solid/`
+* **Design Patterns** (19): Adapter, Builder, Chain of Responsibility, Command, Decorator, Facade, Factory, Factory Method, Iterator, Interpreter, Mediator, Memento, Observer, Proxy, Singleton, State, Strategy, Template Method e Visitor
 
 ---
 
@@ -68,17 +59,25 @@ Os exercícios estão separados por assunto para facilitar a revisão e manter o
 
 ```text
 src/
-└── collections/
-    ├── listas/
-    ├── sets/
-    ├── maps/
-    ├── streams/
-    ├── optional/
-    ├── execoes/
-    ├── generics/
-    ├── interfaces/
-    ├── abstratas/
-    └── enums/
+├── collections/
+│   ├── Listas/
+│   ├── conjuntos/
+│   ├── filas/
+│   ├── mapas/
+│   ├── stream/
+│   ├── optional/
+│   ├── execoes/
+│   ├── generics/
+│   ├── interfaces/
+│   ├── abstratas/
+│   └── enums/
+├── poo/
+│   ├── abstracao/
+│   ├── composicao/
+│   ├── encapsulamento/
+│   ├── solid/
+│   └── designpatterns/
+└── Sets/
 ```
 
 ---
@@ -100,15 +99,20 @@ Clone o repositório:
 git clone https://github.com/AlonsoFavero/java-estudos.git
 ```
 
-Abra o projeto no IntelliJ IDEA e execute as classes de teste disponíveis em cada pacote.
+Abra o projeto no IntelliJ IDEA e execute as classes de teste disponíveis em cada pacote (as classes `Teste*` têm `main`).
+
+Pelo terminal, a partir da raiz do repositório:
+
+```bash
+javac -d out $(find src -name '*.java')
+java -cp out collections.stream.testes.TesteStreamBasica
+```
 
 ---
 
 ## 📈 Status do projeto
 
-✅ Fundamentos de Java estudados e praticados.
-
-Este repositório continuará sendo utilizado como base de revisão e evolução durante minha formação em desenvolvimento Backend.
+Em andamento. O repositório reúne a base de fundamentos, POO, collections, streams, SOLID e design patterns, e continuará sendo utilizado como material de revisão e evolução durante minha formação em desenvolvimento Backend.
 
 ---
 
