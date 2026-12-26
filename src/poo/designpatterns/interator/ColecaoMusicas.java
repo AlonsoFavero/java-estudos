@@ -1,4 +1,6 @@
 package poo.designpatterns.interator;
 
-public class ColecaoMusicas {
+public interface ColecaoMusicas {
+
+    interador criarIterador();
 }
