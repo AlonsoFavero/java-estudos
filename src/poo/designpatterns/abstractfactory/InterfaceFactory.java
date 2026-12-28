@@ -1,4 +1,6 @@
 package poo.designpatterns.abstractfactory;
 
-public class InterfaceFactory {
+public interface InterfaceFactory {
+
+     Botao criarBotao();
 }
