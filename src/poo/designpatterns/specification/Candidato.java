@@ -1,0 +1,19 @@
+package poo.designpatterns.specification;
+
+public class Candidato {
+    private String nome;
+    private int idade;
+
+    public Candidato(String nome, int idade) {
+        this.nome = nome;
+        this.idade = idade;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public int getIdade() {
+        return idade;
+    }
+}
