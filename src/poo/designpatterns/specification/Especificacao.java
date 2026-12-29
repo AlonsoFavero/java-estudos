@@ -1,4 +1,6 @@
 package poo.designpatterns.specification;
 
-public class Especificacao {
+public interface Especificacao {
+
+    boolean testar(Candidato candidato);
 }
